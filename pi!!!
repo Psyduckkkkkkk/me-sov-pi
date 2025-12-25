@@ -1,0 +1,21 @@
+
+from datetime import datetime
+now1=datetime.now()
+print(now1)
+
+z=int(input("enter a numbaaaaaa"))
+
+s0=0
+s1=(2*z)**2
+s1=(2*z)**2
+for x in range(-z,z):
+    for y in range(-z,z):
+        l=((x-0)**2+(y-0)**2)**0.5
+        if l<z:
+            s0+=1
+print("S0's area is ", s0)
+pieee=s0*4/s1
+print("according to my calculations, pie issss---", pieee)
+now2=datetime.now()
+timeUsed=now2-now1
+print("this program used ",timeUsed," of your life")
